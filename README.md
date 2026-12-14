@@ -53,7 +53,10 @@ Customs-Fonts-Roblox/
    ```bash
    python CustomsFontsApp.py
    ```
-   A small floating window titled **Customs Fonts Bridge** will appear on your screen.
+   A small floating window titled **Customs Fonts Bridge** will appear on your screen. 
+   <img width="482" height="367" alt="image" src="https://github.com/user-attachments/assets/6d3a6e71-5126-446d-8db5-3e7f20228e8d" />
+
+
 
 ### Part 2: Install the Roblox Studio Plugin
 1. Open **Roblox Studio** and load your place.
@@ -70,6 +73,15 @@ Customs-Fonts-Roblox/
 5. Select a `ScreenGui` or `Frame` in **Explorer** (optional, it creates a `ScreenGui` automatically if none is selected).
 6. Type your text into the box and click **Generate & Add ImageLabel**.
 7. Accept the Roblox asset publish prompt so your `ImageLabel` saves with a live `rbxassetid://` that every player can see in your published game.
+
+## PLUGIN LOOK: <img width="453" height="642" alt="image" src="https://github.com/user-attachments/assets/0ce0cc00-341f-474f-81f1-1c0a232045bd" />
+
+
+
+
+### PLUGIN + SCRIPT LOOK: <img width="1911" height="707" alt="image" src="https://github.com/user-attachments/assets/be05be61-bd9e-4646-ae71-e921282ecf01" />
+
+
 
 ---
 
