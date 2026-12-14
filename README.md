@@ -34,10 +34,8 @@ Customs-Fonts-Roblox/
 ├── README.md
 ├── LICENSE
 ├── requirements.txt
-├── bridge/
-│   └── CustomsFontsApp.py
-└── plugin/
-    └── Main.lua
+├── CustomsFontsApp.py
+└── Main.lua
 ```
 
 ---
@@ -53,14 +51,14 @@ Customs-Fonts-Roblox/
    ```
 4. Launch the desktop font bridge:
    ```bash
-   python bridge/CustomsFontsApp.py
+   python CustomsFontsApp.py
    ```
    A small floating window titled **Customs Fonts Bridge** will appear on your screen.
 
 ### Part 2: Install the Roblox Studio Plugin
 1. Open **Roblox Studio** and load your place.
 2. In the **Explorer** panel, right-click **ServerStorage** and insert a **Folder** named `CustomsFontsPlugin`.
-3. Right-click `CustomsFontsPlugin`, insert a **Script** named `Main`, and paste all the code from **`plugin/Main.lua`** into it.
+3. Right-click `CustomsFontsPlugin`, insert a **Script** named `Main`, and paste all the code from **`Main.lua`** into it.
 4. Right-click `CustomsFontsPlugin` and select **Save as Local Plugin...**, then click **Save**.
 5. In the top menu, go to **Home -> Game Settings -> Security**, turn **Allow HTTP Requests** to **ON**, and click **Save**.
 
