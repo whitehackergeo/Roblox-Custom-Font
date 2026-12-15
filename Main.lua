@@ -338,16 +338,20 @@ genBtn.MouseButton1Click:Connect(function()
 
 	if autoPublish then
 		task.spawn(function()
-			local pubOk, assetId = pcall(function()
+			local callOk, createResult, assetIdOrErr = pcall(function()
 				return AssetService:CreateAssetAsync(editableImg, Enum.AssetType.Image, {
 					Name = imgLabel.Name
 				})
 			end)
-			if pubOk and assetId then
-				imgLabel.Image = "rbxassetid://" .. tostring(assetId)
-				statusLbl.Text = "Published! ID: rbxassetid://" .. tostring(assetId)
+			if callOk and createResult == Enum.CreateAssetResult.Success and assetIdOrErr then
+				local assetUrl = "rbxassetid://" .. tostring(assetIdOrErr)
+				imgLabel.ImageContent = Content.fromUri(assetUrl)
+				imgLabel.Image = assetUrl
+				editableImg:Destroy()
+				ChangeHistoryService:SetWaypoint("PublishedCustomFontAsset")
+				statusLbl.Text = "Published! ID: " .. assetUrl
 			else
-				statusLbl.Text = "Added to UI! (Accept publish prompt so players see it)"
+				statusLbl.Text = "Publish failed: " .. tostring(assetIdOrErr or createResult)
 			end
 		end)
 	else
